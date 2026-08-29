@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="132" viewBox="0 0 1200 132" role="img" aria-labelledby="title desc">
+  <title id="title">Now</title>
+  <desc id="desc">Now section header.</desc>
+  <rect width="1200" height="132" rx="22" fill="#161410"/>
+  <rect x="1.5" y="1.5" width="1197" height="129" rx="20.5" fill="none" stroke="#2C261C"/>
+  <text x="56" y="58" fill="#E2C98A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" letter-spacing="3">01</text>
+  <text x="112" y="60" fill="#F4EEE4" font-family="Georgia, Songti SC, serif" font-size="36">Now</text>
+  <text x="56" y="98" fill="#8C8578" font-family="WenQuanYi Micro Hei, PingFang SC, Microsoft YaHei, Droid Sans Fallback, sans-serif" font-size="20">正在做的对照实验，而不是一份愿望清单。</text>
+  <g transform="translate(980 40)">
+    <rect width="164" height="52" rx="10" fill="#1E1A14" stroke="#322B21"/>
+    <circle cx="24" cy="26" r="6" fill="#7A9E7E"/>
+    <text x="42" y="32" fill="#B7AFA3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16">FYP ACTIVE</text>
+  </g>
+</svg>

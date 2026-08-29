@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="132" viewBox="0 0 1200 132" role="img" aria-labelledby="title desc">
+  <title id="title">Stack</title>
+  <desc id="desc">Stack section header.</desc>
+  <rect width="1200" height="132" rx="22" fill="#161410"/>
+  <rect x="1.5" y="1.5" width="1197" height="129" rx="20.5" fill="none" stroke="#2C261C"/>
+  <text x="56" y="58" fill="#E2C98A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" letter-spacing="3">03</text>
+  <text x="112" y="60" fill="#F4EEE4" font-family="Georgia, Songti SC, serif" font-size="36">Stack</text>
+  <text x="56" y="98" fill="#8C8578" font-family="WenQuanYi Micro Hei, PingFang SC, Microsoft YaHei, Droid Sans Fallback, sans-serif" font-size="20">只列出仓库里实际出现过的语言与工具。</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" fill="#B7AFA3">
+    <text x="980" y="64">PY</text>
+    <text x="1028" y="64">KT</text>
+    <text x="1076" y="64">JS</text>
+  </g>
+</svg>
