@@ -7,7 +7,7 @@ When I'm not coding, you can find me exploring the latest trends in large langua
 Outside of tech I enjoy reading and learning. A physical bookstore is my happy place. I try to be a lifelong learner, including topics that sit next to CS, like how people pick up language.
 
 **A few things I have built**
-- [FYP1.2.1](https://github.com/MayaCHEN-github/FYP1.2.1): final year project. An eval bench that throws jailbreak prompts at open models and checks whether a synthetic privacy store leaks.
+- [LLM-leakage-eval](https://github.com/MayaCHEN-github/llm-leakage-eval): final year project. An eval bench that throws jailbreak prompts at open models and checks whether a synthetic privacy store leaks.
 - [HierarchicalRL-robot-navigation](https://github.com/MayaCHEN-github/HierarchicalRL-robot-navigation): summer research. Hierarchical DQN + TD3 for navigation in ROS + Gazebo, built on an existing TD3 baseline.
 - [Shop.com](https://github.com/MayaCHEN-github/Shop.com): course full stack shop in React / Node. I built the admin side.
 - [AlarmNest](https://github.com/MayaCHEN-github/AlarmNest): course Android alarm app in Kotlin. Fun to make. Not the path I am on now.
