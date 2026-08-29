@@ -1,10 +1,16 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=28&duration=2000&pause=500&color=e8ab9c&vCenter=true&multiline=true&random=false&width=520&height=150&lines=Welcome+To+My+Github+Space!;My+name+is+Maya+CHEN;CUHK+CS,+Hong+Kong)](https://git.io/typing-svg)
 
-Hey there! 👋 I'm a fresh grad of Computer Science from The Chinese University of Hong Kong. With a passion for understanding how language models actually behave, I enjoy building full stack web apps and diving into LLM evaluation, retrieval and agents, and reinforcement learning in ROS + Gazebo.
+Hey there! 👋 I'm a fresh grad of Computer Science from The Chinese University of Hong Kong. I like turning a fuzzy idea into something I can actually run, then checking whether it does what I think it does. Lately that curiosity lives with language models.
 
 When I'm not coding, you can find me exploring the latest trends in large language models, experimenting with new agent workflows and eval setups, sketching out ideas for my next project, or simply enjoying a quiet afternoon in a bookstore.
 
 Outside of tech I enjoy reading and learning. A physical bookstore is my happy place. I try to be a lifelong learner, including topics that sit next to CS, like how people pick up language.
+
+**A few things I have built**
+- [FYP1.2.1](https://github.com/MayaCHEN-github/FYP1.2.1): final year project. An eval bench that throws jailbreak prompts at open models and checks whether a synthetic privacy store leaks.
+- [HierarchicalRL-robot-navigation](https://github.com/MayaCHEN-github/HierarchicalRL-robot-navigation): summer research. Hierarchical DQN + TD3 for navigation in ROS + Gazebo, built on an existing TD3 baseline.
+- [Shop.com](https://github.com/MayaCHEN-github/Shop.com): course full stack shop in React / Node. I built the admin side.
+- [AlarmNest](https://github.com/MayaCHEN-github/AlarmNest): course Android alarm app in Kotlin. Fun to make. Not the path I am on now.
 
 **Right now**
 - Working through the [IBM RAG and Agentic AI](https://www.coursera.org/professional-certificates/ibm-rag-and-agentic-ai) Professional Certificate and the [Google AI Professional Certificate](https://www.coursera.org/professional-certificates/google-ai) on Coursera. Slow and steady. Cheer me on!
