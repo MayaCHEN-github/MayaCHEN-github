@@ -1,6 +1,6 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=28&duration=2000&pause=500&color=e8ab9c&vCenter=true&multiline=true&random=false&width=520&height=150&lines=Welcome+To+My+Github+Space!;My+name+is+Maya+CHEN;CUHK+CS,+Hong+Kong)](https://git.io/typing-svg)
 
-Hey there! 👋 I'm a fresh grad of Computer Science from The Chinese University of Hong Kong. I like turning a fuzzy idea into something I can actually run, then checking whether it does what I think it does. Lately that curiosity lives with large language models(LLM).
+Hey there! 👋 I'm a fresh grad of Computer Science from The Chinese University of Hong Kong. I like turning a fuzzy idea into something I can actually run, then checking whether it does what I think it does. Lately that curiosity lives with language models.
 
 When I'm not coding, you can find me exploring the latest trends in large language models, experimenting with new agent workflows and eval setups, sketching out ideas for my next project, or simply enjoying a quiet afternoon in a bookstore.
 
