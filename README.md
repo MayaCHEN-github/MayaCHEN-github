@@ -14,6 +14,7 @@ Outside of tech I enjoy reading and learning. A physical bookstore is my happy p
 
 **Right now**
 - Working through the [IBM RAG and Agentic AI](https://www.coursera.org/professional-certificates/ibm-rag-and-agentic-ai) Professional Certificate and the [Google AI Professional Certificate](https://www.coursera.org/professional-certificates/google-ai) on Coursera. Slow and steady. Cheer me on!
+- Picking up Lua basics on [Codédex](https://www.codedex.io/lua) so I can start scripting terminal apps and lightweight embedded systems.
 - From September to December 2026 I will be in Hong Kong for [TARA](https://www.taraprogram.org/) (Technical Alignment Research Accelerator), a 14 week in-person program on technical AI safety. I am really looking forward to Saturday pair programming, working through transformers, interpretability, RL, and model evals with a cohort, and wrapping up with a project presentation. See you on those Saturdays!
 - Currently reading *Social Robots: Boundaries, Potential, Challenges* by Marco Nørskov.
 
